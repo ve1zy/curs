@@ -1,0 +1,9 @@
+crude_type,density_kg_m3,sulfur_pct,light_fraction_pct
+west_siberian_light,825,0.45,34
+west_siberian_medium,845,0.75,29
+heavy_mix,900,1.8,18
+sour_mix,875,2.1,22
+light_mix,815,0.35,40
+arctic_mix,850,1.05,27
+heavy_oil,920,2.8,13
+condensate_mix,790,0.2,48

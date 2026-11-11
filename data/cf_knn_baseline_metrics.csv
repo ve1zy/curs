@@ -1,0 +1,4 @@
+,precision@5,ndcg@5,map@5,tech_corridor_rate,avg_overlap,energy_ratio
+kNN all_params,0.0323,0.0323,0.016,0.0774,12.6108,1.2531
+content_input,0.5548,0.7147,0.6108,1.0,9.3242,1.2496
+random_reference,0.0019,,,,,
