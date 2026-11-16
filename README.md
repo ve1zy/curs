@@ -20,6 +20,7 @@
 | `data/` | Датасет (CSV): режимы, профили, справочник сырья, матрица «профиль × режим» — создаётся после запуска ноутбука |
 | `notebooks/01_generation_and_eda.ipynb` | Генерация 6000 режимов, упрощённая модель «режим → результат», оценки пригодности и первичный EDA |
 | `notebooks/02_cf_knn_baseline.ipynb` | Baseline (недели 3–4): item-based kNN + контентный скор, train/val/test, метрики, примеры рекомендаций |
+| `notebooks/03_als_matrix_factorization.ipynb` | ALS (недели 5–6): своя реализация на numpy, подбор ранга/регуляризации/смещений по валидации, анализ скрытых факторов |
 | `src/models/` | Реализация моделей: CF kNN (baseline), ALS, гибрид — недели 3–8 |
 | `src/data/` | Генератор синтетических данных + модель «режим → результат» — неделя 2 |
 | `src/` | Общие модули: метрики, рекомендер, утилиты |
@@ -64,4 +65,5 @@
 | План, введение, постановка задачи | готово |
 | Генерация данных и первичный EDA | готово: `notebooks/01_generation_and_eda.ipynb`, CSV в `data/` |
 | CF kNN baseline | готово: `notebooks/02_cf_knn_baseline.ipynb` (kNN + контентный скор, метрики в `data/cf_knn_baseline_metrics.csv`) |
-| ALS, гибрид | следующий этап |
+| ALS | готово: `notebooks/03_als_matrix_factorization.ipynb` (лучший: rank=50, reg=0.05 без смещений; метрики в `data/als_metrics.csv`) |
+| Гибрид | следующий этап |
