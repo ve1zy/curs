@@ -96,7 +96,7 @@ st.markdown('### Топ-K режимов')
 show_cols = ['mode_id', 'crude_type', 'season', 'feed_rate_tph', 'feed_temp_c', 'reflux_tph', 'steam_pct',
              'gasoline_yield_pct', 'light_diesel_yield_pct', 'heavy_diesel_yield_pct', 'overlap_c',
              'sulfur_pct', 'energy_mwh_t', 'в регламенте']
-st.dataframe(rec[show_cols].round(2), use_container_width=True, hide_index=True)
+st.dataframe(rec[show_cols].round(2), width='stretch', hide_index=True)
 
 c1, c2, c3 = st.columns(3)
 c1.metric('Доля в регламентном коридоре (топ-K)', f'{(rec["в регламенте"] == "✅").mean():.0%}')
